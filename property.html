@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalle de Propiedad</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero-header">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1 class="animate-text">Encuentra tu <span>hogar ideal</span></h1>
+      <p class="animate-text">Propiedades seleccionadas en todo México</p>
+    </div>
+  </header>
+
+  
+
+ 
+
+  <main class="container" id="property-detail">
+  <div class="property-detail-card">
+    <div class="detail-header">
+      <a href="index.html" class="btn-back">⬅ Volver</a>
+    </div>
+    <!-- Imagen principal -->
+    <div class="main-image-container">
+      <img id="mainImage" src="${property.img}" alt="Imagen principal de ${property.title}">
+    </div>
+    
+    <!-- Carrusel de miniaturas -->
+    <div class="image-carousel">
+      <div class="carousel-wrapper">
+        <img class="carousel-item" src="${property.img}" alt="Miniatura 1" data-index="0">
+        <img class="carousel-item" src="https://picsum.photos/800/400?2" alt="Miniatura 2" data-index="1">
+        <img class="carousel-item" src="https://picsum.photos/800/400?3" alt="Miniatura 3" data-index="2">
+        <img class="carousel-item" src="https://picsum.photos/800/400?4" alt="Miniatura 4" data-index="3">
+      </div>
+    </div>
+
+    <div class="card-body">
+      <h2>${property.title}</h2>
+      <p><strong>Tipo:</strong> ${property.type}</p>
+      <p><strong>Ubicación:</strong> ${property.state}</p>
+      <p><strong>Precio:</strong> ${property.price}</p>
+      <p>${property.description}</p>
+      <div style="margin-top:16px">
+        <button class="btn-whatsapp" id="openModal">📲 Contactar por Whatsapp</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+
+
+
+
+
+
+
+  <!-- Modal Contacto -->
+<div class="modal" id="contactModal">
+  <div class="modal-content">
+    <h3>Contactar al Vendedor</h3>
+    <label for="fullName">Nombre completo</label>
+    <input type="text" id="fullName" placeholder="Tu nombre completo">
+
+    <label for="phoneNumber">Número de teléfono</label>
+    <input type="tel" id="phoneNumber" placeholder="Ej. +52 111 111 1111">
+
+    <div class="modal-actions">
+      <button id="cancelModal" class="btn-cancel">Cancelar</button>
+      <button id="sendWhatsApp" class="btn-confirm">Enviar</button>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <div class="logo">🏠</div>
+      <h2>Inmuebles</h2>
+      <p>Compra tu casa soñada con nosotros. Propiedades seleccionadas en todo México.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Enlaces</h4>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="#">Propiedades</a></li>
+        <li><a href="#">Nosotros</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contacto</h4>
+      <p>📍 Ciudad de México, MX</p>
+      <p>📞 +52 111 111 111</p>
+      <p>✉️ contacto@inmuebles.com</p>
+      <div class="footer-social">
+        <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+        <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"></a>
+        <a href="#"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/twitter.svg" alt="Twitter"></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Inmuebles - Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+
+  <script src="property.js"></script>
+</body>
+</html>

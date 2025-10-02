@@ -1,0 +1,378 @@
+:root{
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --accent1:linear-gradient(90deg,#6366f1 0%,#ec4899 100%);
+}
+*{box-sizing:border-box}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#0f172a}
+.container{max-width:1100px;margin:24px auto;padding:0 16px}
+.site-header{display:flex;align-items:center;justify-content:space-between;padding:18px 16px;background:transparent}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,#6366f1,#ec4899);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+.brand h1{margin:0;font-size:18px}
+.brand small{color:var(--muted)}
+.nav a{margin-left:12px;color:var(--muted);text-decoration:none}
+.nav a:hover{color:#111827}
+
+.hero-header {
+  position: relative;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  color: white;
+  --bg-image: url(''); /* Inicializamos la variable aquí */
+}
+
+.hero-header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: var(--bg-image); /* Usamos la variable aquí */
+  transition: opacity 1.5s ease-in-out;
+  z-index: 0;
+  opacity: 1;
+}
+
+.hero-header .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.hero-content span {
+  background: linear-gradient(90deg,#6366f1,#ec4899);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+
+
+select,input{padding:10px 12px;border-radius:10px;border:1px solid #e6e9ef}
+input{min-width:220px}
+.section{margin-top:24px}
+.section-header{display:flex;align-items:end;justify-content:space-between}
+.section-header h3{margin:0}
+/* Card */
+.card{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 8px 30px rgba(15,23,42,0.06);border:1px solid #eef2f6;display:block;color:inherit;text-decoration:none;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card img{width:100%;height:200px;object-fit:cover}
+.card-body{padding:12px}
+.badge{position:absolute;left:12px;top:12px;background:rgba(255,255,255,0.9);padding:6px 10px;border-radius:999px;font-weight:600}
+.price{position:absolute;right:12px;top:12px;background:rgba(0,0,0,0.6);color:white;padding:6px 10px;border-radius:10px}
+.prop-meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px}
+.prop-meta .loc{color:var(--muted);font-size:13px}
+.btn-whatsapp{background:linear-gradient(90deg,#10b981,#059669);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600;display:inline-flex;gap:8px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:12px}
+.state-section{margin-bottom:22px}
+.state-header{display:flex;justify-content:space-between;align-items:center}
+.state-title{font-weight:700}
+/* Swiper overrides */
+.swiper{padding:12px 6px}
+.swiper-slide{height:auto}
+/* Responsive */
+@media (max-width:720px){
+  .hero{flex-direction:column;gap:10px}
+  .hero-right{width:100%;justify-content:space-between}
+  .card img{height:160px}
+}
+
+/* Retroceso property.html */
+.detail-header{
+  padding: 12px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.btn-back{
+  background:#e5e7eb;
+  color:#111827;
+  padding:8px 14px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:600;
+  display:inline-flex;
+  align-items:center;
+  transition: background 0.2s;
+}
+.btn-back:hover{
+  background:#d1d5db;
+}
+
+
+
+/* Footer */
+/* === Footer === */
+.site-footer {
+  background: #1a2238; /* Un tono más oscuro para un toque elegante */
+  color: #e2e8f0; /* Colores más suaves y claros para contrastar con el fondo oscuro */
+  padding: 60px 0 30px; /* Un poco más de espacio para hacerlo visualmente más equilibrado */
+  margin-top: 60px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Sombra sutil para darle profundidad */
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Columnas más anchas para más espacio */
+  gap: 40px; /* Más espacio entre los elementos */
+}
+
+.footer-brand .logo {
+  width: 60px; /* Un logo más grande para hacerlo más visible */
+  height: 60px;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.footer-brand h2 {
+  font-size: 26px;
+  margin: 15px 0;
+  color: #fff;
+  font-weight: bold; /* Hacerlo más llamativo */
+}
+
+.footer-brand p {
+  font-size: 16px;
+  color: #d1d5db;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px; /* Más espacio entre los links */
+}
+
+.footer-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s, transform 0.2s ease-in-out; /* Transición más suave */
+}
+
+.footer-links a:hover {
+  color: #6366f1; /* Un color de hover más brillante */
+  transform: translateX(5px); /* Efecto de movimiento suave */
+}
+
+.footer-contact p {
+  margin: 6px 0;
+  color: #cbd5e1;
+}
+
+.footer-social {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.footer-social a {
+  display: inline-block;
+  transition: transform 0.2s ease-in-out;
+}
+
+.footer-social img {
+  width: 28px;
+  height: 28px;
+  filter: invert(90%);
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.footer-social img:hover {
+  transform: scale(1.3); /* Agrandar el icono */
+  filter: invert(100%);
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 15px;
+  font-size: 14px;
+  color: #94a3b8;
+  letter-spacing: 0.5px; /* Espaciado de las letras */
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .footer-social {
+    justify-content: center;
+  }
+  .footer-links a {
+    font-size: 18px; /* Aumentar tamaño de los links en móviles */
+  }
+}
+
+
+
+
+/* === Modal  property.html=== */
+.modal {
+  display: none; /* inicia oculto */
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal.active {
+  display: flex; /* se mostrará solo cuando tenga la clase active */
+}
+
+
+.modal-content{
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+.modal-content h3{
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+
+.modal-content label{
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.modal-content input{
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.modal-actions{
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-cancel{
+  background: #e5e7eb;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-cancel:hover{
+  background: #d1d5db;
+}
+
+.btn-confirm{
+  background: linear-gradient(90deg,#10b981,#059669);
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-confirm:hover{
+  opacity: 0.9;
+}
+
+
+
+
+
+
+
+
+
+
+/* Estilos para la imagen principal property.html */
+.main-image-container img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+/* Carrusel de imágenes */
+.image-carousel {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 10px 0;
+}
+
+.carousel-wrapper {
+  display: flex;
+  gap: 10px;
+}
+
+.carousel-item {
+  width: 100px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.carousel-item:hover {
+  transform: scale(1.1);
+}
+
+.carousel-item.selected {
+  border: 3px solid #6366f1;
+}
